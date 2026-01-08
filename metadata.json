@@ -1,0 +1,5 @@
+{
+  "name": "Copy of WebGen Architect Agent",
+  "description": "An intelligent agent that analyzes uploaded images and PDFs to generate a structured, full-featured website with AI-generated visuals. Supports preview and ZIP download.",
+  "requestFramePermissions": []
+}
